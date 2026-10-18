@@ -1,0 +1,1 @@
+C:\Users\gusve\Documents\Stuff\Github\Mayro64FM_Mobile\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\FramePacing\UnitySwappyWrapper.h

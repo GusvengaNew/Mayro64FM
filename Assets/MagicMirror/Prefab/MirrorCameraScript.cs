@@ -56,7 +56,7 @@ public class MirrorCameraScript : MonoBehaviour
             reflectionTexture = new RenderTexture(mirrorScript.TextureSize, mirrorScript.TextureSize, 16);
             reflectionTexture.filterMode = FilterMode.Bilinear;
             reflectionTexture.antiAliasing = 1;
-            reflectionTexture.name = "MirrorRenderTexture_" + GetInstanceID();
+            reflectionTexture.name = "MirrorRenderTexture_" + GetEntityId();
             reflectionTexture.hideFlags = HideFlags.HideAndDontSave;
             reflectionTexture.autoGenerateMips = false;
             reflectionTexture.wrapMode = TextureWrapMode.Clamp;
