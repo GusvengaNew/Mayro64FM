@@ -104,7 +104,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Volcano.unity
     guid: 2932f7842364947488076d3332e82627
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/Welcome.unity
     guid: e242f268cf6dbc64bb69b812358255a5
   - enabled: 1

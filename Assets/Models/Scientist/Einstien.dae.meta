@@ -1,589 +1,179 @@
 fileFormatVersion: 2
 guid: 24e7f4163c6fece4a9c2e98ffb4547b3
 ModelImporter:
-  serializedVersion: 24501
-  internalIDToNameTable:
-  - first:
-      1: 100000
-    second: Bip02
-  - first:
-      1: 100002
-    second: Bip02_Head
-  - first:
-      1: 100004
-    second: Bip02_L_Arm
-  - first:
-      1: 100006
-    second: Bip02_L_Arm1
-  - first:
-      1: 100008
-    second: Bip02_L_Arm2
-  - first:
-      1: 100010
-    second: Bip02_L_Foot
-  - first:
-      1: 100012
-    second: Bip02_L_Hand
-  - first:
-      1: 100014
-    second: Bip02_L_Leg
-  - first:
-      1: 100016
-    second: Bip02_L_Leg1
-  - first:
-      1: 100018
-    second: Bip02_Neck
-  - first:
-      1: 100020
-    second: Bip02_Pelvis
-  - first:
-      1: 100022
-    second: Bip02_R_Arm
-  - first:
-      1: 100024
-    second: Bip02_R_Arm1
-  - first:
-      1: 100026
-    second: Bip02_R_Arm2
-  - first:
-      1: 100028
-    second: Bip02_R_Foot
-  - first:
-      1: 100030
-    second: Bip02_R_Hand
-  - first:
-      1: 100032
-    second: Bip02_R_Leg
-  - first:
-      1: 100034
-    second: Bip02_R_Leg1
-  - first:
-      1: 100036
-    second: Bip02_Spine
-  - first:
-      1: 100038
-    second: Bip02_Spine1
-  - first:
-      1: 100040
-    second: Bip02_Spine2
-  - first:
-      1: 100042
-    second: Bone01
-  - first:
-      1: 100044
-    second: //RootNode
-  - first:
-      1: 100046
-    second: mesh0
-  - first:
-      1: 100048
-    second: mesh1
-  - first:
-      1: 100050
-    second: mesh10
-  - first:
-      1: 100052
-    second: mesh11
-  - first:
-      1: 100054
-    second: mesh12
-  - first:
-      1: 100056
-    second: mesh13
-  - first:
-      1: 100058
-    second: mesh14
-  - first:
-      1: 100060
-    second: mesh15
-  - first:
-      1: 100062
-    second: mesh16
-  - first:
-      1: 100064
-    second: mesh17
-  - first:
-      1: 100066
-    second: mesh18
-  - first:
-      1: 100068
-    second: mesh19
-  - first:
-      1: 100070
-    second: mesh2
-  - first:
-      1: 100072
-    second: mesh20
-  - first:
-      1: 100074
-    second: mesh3
-  - first:
-      1: 100076
-    second: mesh4
-  - first:
-      1: 100078
-    second: mesh5
-  - first:
-      1: 100080
-    second: mesh6
-  - first:
-      1: 100082
-    second: mesh7
-  - first:
-      1: 100084
-    second: mesh8
-  - first:
-      1: 100086
-    second: mesh9
-  - first:
-      4: 400000
-    second: Bip02
-  - first:
-      4: 400002
-    second: Bip02_Head
-  - first:
-      4: 400004
-    second: Bip02_L_Arm
-  - first:
-      4: 400006
-    second: Bip02_L_Arm1
-  - first:
-      4: 400008
-    second: Bip02_L_Arm2
-  - first:
-      4: 400010
-    second: Bip02_L_Foot
-  - first:
-      4: 400012
-    second: Bip02_L_Hand
-  - first:
-      4: 400014
-    second: Bip02_L_Leg
-  - first:
-      4: 400016
-    second: Bip02_L_Leg1
-  - first:
-      4: 400018
-    second: Bip02_Neck
-  - first:
-      4: 400020
-    second: Bip02_Pelvis
-  - first:
-      4: 400022
-    second: Bip02_R_Arm
-  - first:
-      4: 400024
-    second: Bip02_R_Arm1
-  - first:
-      4: 400026
-    second: Bip02_R_Arm2
-  - first:
-      4: 400028
-    second: Bip02_R_Foot
-  - first:
-      4: 400030
-    second: Bip02_R_Hand
-  - first:
-      4: 400032
-    second: Bip02_R_Leg
-  - first:
-      4: 400034
-    second: Bip02_R_Leg1
-  - first:
-      4: 400036
-    second: Bip02_Spine
-  - first:
-      4: 400038
-    second: Bip02_Spine1
-  - first:
-      4: 400040
-    second: Bip02_Spine2
-  - first:
-      4: 400042
-    second: Bone01
-  - first:
-      4: 400044
-    second: //RootNode
-  - first:
-      4: 400046
-    second: mesh0
-  - first:
-      4: 400048
-    second: mesh1
-  - first:
-      4: 400050
-    second: mesh10
-  - first:
-      4: 400052
-    second: mesh11
-  - first:
-      4: 400054
-    second: mesh12
-  - first:
-      4: 400056
-    second: mesh13
-  - first:
-      4: 400058
-    second: mesh14
-  - first:
-      4: 400060
-    second: mesh15
-  - first:
-      4: 400062
-    second: mesh16
-  - first:
-      4: 400064
-    second: mesh17
-  - first:
-      4: 400066
-    second: mesh18
-  - first:
-      4: 400068
-    second: mesh19
-  - first:
-      4: 400070
-    second: mesh2
-  - first:
-      4: 400072
-    second: mesh20
-  - first:
-      4: 400074
-    second: mesh3
-  - first:
-      4: 400076
-    second: mesh4
-  - first:
-      4: 400078
-    second: mesh5
-  - first:
-      4: 400080
-    second: mesh6
-  - first:
-      4: 400082
-    second: mesh7
-  - first:
-      4: 400084
-    second: mesh8
-  - first:
-      4: 400086
-    second: mesh9
-  - first:
-      21: 2100000
-    second: Sci2_Hand1_bmp
-  - first:
-      21: 2100002
-    second: Sci2_Knuckles_bmp
-  - first:
-      21: 2100004
-    second: SCI2_Needle1_bmp
-  - first:
-      21: 2100006
-    second: Sci2_Chrome1_bmp
-  - first:
-      21: 2100008
-    second: Sci3_Back2__bmp
-  - first:
-      21: 2100010
-    second: Sci3_L-Leg__bmp
-  - first:
-      21: 2100012
-    second: Sci3_Shoe__bmp
-  - first:
-      21: 2100014
-    second: Sci3_Chest__bmp
-  - first:
-      21: 2100016
-    second: Sci3_Pelvis__bmp
-  - first:
-      21: 2100018
-    second: Sci3_C-Tail__bmp
-  - first:
-      21: 2100020
-    second: SCI3_LegBack1_bmp
-  - first:
-      21: 2100022
-    second: SCI3_Collar1_bmp
-  - first:
-      21: 2100024
-    second: Sci3_R-Leg__bmp
-  - first:
-      21: 2100026
-    second: Sci3_R-Arm__bmp
-  - first:
-      21: 2100028
-    second: Sci3_L-Arm__bmp
-  - first:
-      21: 2100030
-    second: Hair_Side2_bmp
-  - first:
-      21: 2100032
-    second: Face1_bmp
-  - first:
-      21: 2100034
-    second: Hair_Side1_bmp
-  - first:
-      21: 2100036
-    second: Stache1_bmp
-  - first:
-      21: 2100038
-    second: Sci2_Tounge_bmp
-  - first:
-      21: 2100040
-    second: Sci2_Teeth_bmp
-  - first:
-      43: 4300000
-    second: mesh0
-  - first:
-      43: 4300002
-    second: mesh1
-  - first:
-      43: 4300004
-    second: mesh2
-  - first:
-      43: 4300006
-    second: mesh3
-  - first:
-      43: 4300008
-    second: mesh4
-  - first:
-      43: 4300010
-    second: mesh5
-  - first:
-      43: 4300012
-    second: mesh6
-  - first:
-      43: 4300014
-    second: mesh7
-  - first:
-      43: 4300016
-    second: mesh8
-  - first:
-      43: 4300018
-    second: mesh9
-  - first:
-      43: 4300020
-    second: mesh10
-  - first:
-      43: 4300022
-    second: mesh11
-  - first:
-      43: 4300024
-    second: mesh12
-  - first:
-      43: 4300026
-    second: mesh13
-  - first:
-      43: 4300028
-    second: mesh14
-  - first:
-      43: 4300030
-    second: mesh15
-  - first:
-      43: 4300032
-    second: mesh16
-  - first:
-      43: 4300034
-    second: mesh17
-  - first:
-      43: 4300036
-    second: mesh18
-  - first:
-      43: 4300038
-    second: mesh19
-  - first:
-      43: 4300040
-    second: mesh20
-  - first:
-      95: 9500000
-    second: //RootNode
-  - first:
-      137: 13700000
-    second: mesh0
-  - first:
-      137: 13700002
-    second: mesh1
-  - first:
-      137: 13700004
-    second: mesh10
-  - first:
-      137: 13700006
-    second: mesh11
-  - first:
-      137: 13700008
-    second: mesh12
-  - first:
-      137: 13700010
-    second: mesh13
-  - first:
-      137: 13700012
-    second: mesh14
-  - first:
-      137: 13700014
-    second: mesh15
-  - first:
-      137: 13700016
-    second: mesh16
-  - first:
-      137: 13700018
-    second: mesh17
-  - first:
-      137: 13700020
-    second: mesh18
-  - first:
-      137: 13700022
-    second: mesh19
-  - first:
-      137: 13700024
-    second: mesh2
-  - first:
-      137: 13700026
-    second: mesh20
-  - first:
-      137: 13700028
-    second: mesh3
-  - first:
-      137: 13700030
-    second: mesh4
-  - first:
-      137: 13700032
-    second: mesh5
-  - first:
-      137: 13700034
-    second: mesh6
-  - first:
-      137: 13700036
-    second: mesh7
-  - first:
-      137: 13700038
-    second: mesh8
-  - first:
-      137: 13700040
-    second: mesh9
-  externalObjects:
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Face1_bmp
-    second: {fileID: 2100000, guid: 146ca5cc464ded748a39e620d3071f92, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Hair_Side1_bmp
-    second: {fileID: 2100000, guid: 460e9a14b2a672940823f9e1013927ba, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Hair_Side2_bmp
-    second: {fileID: 2100000, guid: a988f9fb5dbc5544090cea4c09238786, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: SCI2_Needle1_bmp
-    second: {fileID: 2100000, guid: 796dd19c03285d14cae688c4aa6fb9a2, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: SCI3_Collar1_bmp
-    second: {fileID: 2100000, guid: 5d08290c9460f9042b7433dd353507b4, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: SCI3_LegBack1_bmp
-    second: {fileID: 2100000, guid: 9e2d236b3b0c5544e8d5bd06d141aca4, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci2_Chrome1_bmp
-    second: {fileID: 2100000, guid: d57675b0fe931494eab92591a5b3bd67, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci2_Hand1_bmp
-    second: {fileID: 2100000, guid: 4e68c2bbe2100304fa402dd437a8a2ca, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci2_Knuckles_bmp
-    second: {fileID: 2100000, guid: 9490c4e0615708d4eb066c2442b4a22f, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci2_Teeth_bmp
-    second: {fileID: 2100000, guid: aedf5ca977c2f174ab96ea251988e768, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci2_Tounge_bmp
-    second: {fileID: 2100000, guid: 4b43caba68d9bdf43bd1163c80c6df56, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_Back2__bmp
-    second: {fileID: 2100000, guid: 72b3023e8a4235140bb693559d026591, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_C-Tail__bmp
-    second: {fileID: 2100000, guid: 4c635c3c9853c8541ac056ae8b8050ab, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_Chest__bmp
-    second: {fileID: 2100000, guid: 0abbe803778fcd944a6836f6d2d75add, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_L-Arm__bmp
-    second: {fileID: 2100000, guid: 9d5f91317dd7ceb478306b56fc71307a, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_L-Leg__bmp
-    second: {fileID: 2100000, guid: 0145c36edd2dbca4caa237153035d959, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_Pelvis__bmp
-    second: {fileID: 2100000, guid: 2477e89f1de7f5749b5eab36b56ae937, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_R-Arm__bmp
-    second: {fileID: 2100000, guid: 6e4a1913ff104ff4c8760b9ee689cd46, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_R-Leg__bmp
-    second: {fileID: 2100000, guid: 15a90d6248878a1449ac3b4570a4264f, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Sci3_Shoe__bmp
-    second: {fileID: 2100000, guid: f59d56bb7891cb346b27aa6cda861d93, type: 2}
-  - first:
-      type: UnityEngine:Material
-      assembly: UnityEngine.CoreModule
-      name: Stache1_bmp
-    second: {fileID: 2100000, guid: 0b85fd50ceb3892458a2b49fd5acade8, type: 2}
+  serializedVersion: 22
+  fileIDToRecycleName:
+    100000: Bip02
+    100002: Bip02_Head
+    100004: Bip02_L_Arm
+    100006: Bip02_L_Arm1
+    100008: Bip02_L_Arm2
+    100010: Bip02_L_Foot
+    100012: Bip02_L_Hand
+    100014: Bip02_L_Leg
+    100016: Bip02_L_Leg1
+    100018: Bip02_Neck
+    100020: Bip02_Pelvis
+    100022: Bip02_R_Arm
+    100024: Bip02_R_Arm1
+    100026: Bip02_R_Arm2
+    100028: Bip02_R_Foot
+    100030: Bip02_R_Hand
+    100032: Bip02_R_Leg
+    100034: Bip02_R_Leg1
+    100036: Bip02_Spine
+    100038: Bip02_Spine1
+    100040: Bip02_Spine2
+    100042: Bone01
+    100044: //RootNode
+    100046: mesh0
+    100048: mesh1
+    100050: mesh10
+    100052: mesh11
+    100054: mesh12
+    100056: mesh13
+    100058: mesh14
+    100060: mesh15
+    100062: mesh16
+    100064: mesh17
+    100066: mesh18
+    100068: mesh19
+    100070: mesh2
+    100072: mesh20
+    100074: mesh3
+    100076: mesh4
+    100078: mesh5
+    100080: mesh6
+    100082: mesh7
+    100084: mesh8
+    100086: mesh9
+    400000: Bip02
+    400002: Bip02_Head
+    400004: Bip02_L_Arm
+    400006: Bip02_L_Arm1
+    400008: Bip02_L_Arm2
+    400010: Bip02_L_Foot
+    400012: Bip02_L_Hand
+    400014: Bip02_L_Leg
+    400016: Bip02_L_Leg1
+    400018: Bip02_Neck
+    400020: Bip02_Pelvis
+    400022: Bip02_R_Arm
+    400024: Bip02_R_Arm1
+    400026: Bip02_R_Arm2
+    400028: Bip02_R_Foot
+    400030: Bip02_R_Hand
+    400032: Bip02_R_Leg
+    400034: Bip02_R_Leg1
+    400036: Bip02_Spine
+    400038: Bip02_Spine1
+    400040: Bip02_Spine2
+    400042: Bone01
+    400044: //RootNode
+    400046: mesh0
+    400048: mesh1
+    400050: mesh10
+    400052: mesh11
+    400054: mesh12
+    400056: mesh13
+    400058: mesh14
+    400060: mesh15
+    400062: mesh16
+    400064: mesh17
+    400066: mesh18
+    400068: mesh19
+    400070: mesh2
+    400072: mesh20
+    400074: mesh3
+    400076: mesh4
+    400078: mesh5
+    400080: mesh6
+    400082: mesh7
+    400084: mesh8
+    400086: mesh9
+    2100000: Sci2_Hand1_bmp
+    2100002: Sci2_Knuckles_bmp
+    2100004: SCI2_Needle1_bmp
+    2100006: Sci2_Chrome1_bmp
+    2100008: Sci3_Back2__bmp
+    2100010: Sci3_L-Leg__bmp
+    2100012: Sci3_Shoe__bmp
+    2100014: Sci3_Chest__bmp
+    2100016: Sci3_Pelvis__bmp
+    2100018: Sci3_C-Tail__bmp
+    2100020: SCI3_LegBack1_bmp
+    2100022: SCI3_Collar1_bmp
+    2100024: Sci3_R-Leg__bmp
+    2100026: Sci3_R-Arm__bmp
+    2100028: Sci3_L-Arm__bmp
+    2100030: Hair_Side2_bmp
+    2100032: Face1_bmp
+    2100034: Hair_Side1_bmp
+    2100036: Stache1_bmp
+    2100038: Sci2_Tounge_bmp
+    2100040: Sci2_Teeth_bmp
+    4300000: mesh0
+    4300002: mesh1
+    4300004: mesh2
+    4300006: mesh3
+    4300008: mesh4
+    4300010: mesh5
+    4300012: mesh6
+    4300014: mesh7
+    4300016: mesh8
+    4300018: mesh9
+    4300020: mesh10
+    4300022: mesh11
+    4300024: mesh12
+    4300026: mesh13
+    4300028: mesh14
+    4300030: mesh15
+    4300032: mesh16
+    4300034: mesh17
+    4300036: mesh18
+    4300038: mesh19
+    4300040: mesh20
+    9500000: //RootNode
+    13700000: mesh0
+    13700002: mesh1
+    13700004: mesh10
+    13700006: mesh11
+    13700008: mesh12
+    13700010: mesh13
+    13700012: mesh14
+    13700014: mesh15
+    13700016: mesh16
+    13700018: mesh17
+    13700020: mesh18
+    13700022: mesh19
+    13700024: mesh2
+    13700026: mesh20
+    13700028: mesh3
+    13700030: mesh4
+    13700032: mesh5
+    13700034: mesh6
+    13700036: mesh7
+    13700038: mesh8
+    13700040: mesh9
+  externalObjects: {}
   materials:
-    materialImportMode: 1
+    importMaterials: 1
     materialName: 0
     materialSearch: 1
     materialLocation: 1
-    searchTexturesGlobally: 1
   animations:
     legacyGenerateAnimations: 4
     bakeSimulation: 0
     resampleCurves: 1
     optimizeGameObjects: 0
-    removeConstantScaleCurves: 0
     motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
     animationImportErrors: 
     animationImportWarnings: 
     animationRetargetingWarnings: 
     animationDoRetargetingWarnings: 0
     importAnimatedCustomProperties: 0
-    importConstraints: 0
     animationCompression: 1
     animationRotationError: 0.5
     animationPositionError: 0.5
@@ -598,55 +188,32 @@ ModelImporter:
     globalScale: 1
     meshCompression: 0
     addColliders: 0
-    useSRGBMaterialColor: 1
-    sortHierarchyByName: 1
-    importPhysicalCameras: 0
     importVisibility: 1
     importBlendShapes: 1
     importCameras: 1
     importLights: 1
-    nodeNameCollisionStrategy: 0
-    fileIdsGeneration: 1
     swapUVChannels: 0
     generateSecondaryUV: 0
     useFileUnits: 1
+    optimizeMeshForGPU: 1
     keepQuads: 0
     weldVertices: 1
-    bakeAxisConversion: 0
     preserveHierarchy: 0
-    skinWeightsMode: 0
-    maxBonesPerVertex: 4
-    minBoneWeight: 0.001
-    optimizeBones: 1
-    generateMeshLods: 0
-    meshLodGenerationFlags: 0
-    maximumMeshLod: -1
-    importUVs: -1
-    importVertexColors: 1
-    meshOptimizationFlags: -1
     indexFormat: 0
     secondaryUVAngleDistortion: 8
     secondaryUVAreaDistortion: 15.000001
     secondaryUVHardAngle: 88
-    secondaryUVMarginMethod: 0
-    secondaryUVMinLightmapResolution: 40
-    secondaryUVMinObjectScale: 1
     secondaryUVPackMargin: 4
     useFileScale: 1
-    strictVertexDataChecks: 0
   tangentSpace:
     normalSmoothAngle: 60
     normalImportMode: 0
     tangentImportMode: 3
     normalCalculationMode: 4
-    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
-    blendShapeNormalImportMode: 1
-    normalSmoothingSource: 0
-    calculateBlendshapeNormalsDeltaFromImportedNormals: 1
-  referencedClips: []
   importAnimation: 1
+  copyAvatar: 0
   humanDescription:
-    serializedVersion: 3
+    serializedVersion: 2
     human: []
     skeleton: []
     armTwist: 0.5
@@ -656,19 +223,14 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
-    globalScale: 1
     rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
     hasTranslationDoF: 0
     hasExtraRoot: 0
     skeletonHasParents: 1
   lastHumanDescriptionAvatarSource: {instanceID: 0}
-  autoGenerateAvatarMappingIfUnspecified: 1
   animationType: 2
   humanoidOversampling: 1
-  avatarSetup: 1
-  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
-  importBlendShapeDeformPercent: 0
-  remapMaterialsIfMaterialImportModeIsNone: 1
   additionalBone: 0
   userData: 
   assetBundleName: 

@@ -200,7 +200,7 @@ namespace EnhancedTriggerbox.Component
                 int drag;
                 if (int.TryParse(setDrag, out drag))
                 {
-                    rigbody.linearDamping = drag;
+                    rigbody.drag = drag;
                 }
                 else
                 {
@@ -213,7 +213,7 @@ namespace EnhancedTriggerbox.Component
                 float aDrag;
                 if (float.TryParse(setAngularDrag, out aDrag))
                 {
-                    rigbody.angularDamping = aDrag;
+                    rigbody.angularDrag = aDrag;
                 }
                 else
                 {

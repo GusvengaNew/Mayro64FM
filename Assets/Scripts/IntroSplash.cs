@@ -13,7 +13,7 @@ public class IntroSplash : MonoBehaviour
 	// Token: 0x060003B2 RID: 946 RVA: 0x00020F1C File Offset: 0x0001F31C
 	public void Start()
 	{
-		int num = UnityEngine.Random.Range(0, this.Tips.Length);
+		int num = Mathf.RoundToInt(UnityEngine.Random.Range(0f, 94f));
 		this.TipText.text = this.Tips[num];
 	}
 
@@ -126,26 +126,7 @@ public class IntroSplash : MonoBehaviour
 		"Divine intellect!",
 		"Worth the wait!",
 		"These things, they take time!",
-		"Makes life fumofumo!",
-		"The Android port was finally fixed!",
-		"So what's it gonna be? Huh? HUH?",
-		"And that's the tale of the supra cretin!",
-		"Averi!",
-		"That there wasn't gettin' any lighter.",
-		"Uhh deltarune tommorow",
-		"Teto word of the day!",
-		"6...",
-		"7...",
-		"Wut?",
-		"You fat cat!",
-		"Stinky! Stinky, stinky boy!",
-		"Mukyu!",
-		"20 + 20 + 20 + 7?",
-		"The answer is so easy, teacher.",
-		"DELTATIME TOMMOROW!!!!!!111111!!!!",
-		"I eat, Jon. It's what I do.",
-		"I have nothing to say about Episode 3",
-		"Nah, we're not adding no animated skins.",
+		"Makes life fumofumo!"
 	};
 
 	// Token: 0x0400068A RID: 1674
