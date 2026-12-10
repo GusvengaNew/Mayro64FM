@@ -4,3 +4,4 @@ The project is quite a mess and it might be hard to figure out how this whole th
 
 Also AI slop code warning. There isn't much of it, but since my lazy ass didn't know programming (and still doesn't) when making some of the later updates, I tried out GPT's code quite early on. I don't want to rely so much on AI code, so I'll probably stop doing stuff in Unity for the moment, or maybe even try to learn, but that might take a few billion years.
 
+Note: The models folder has prefabs in it too.
